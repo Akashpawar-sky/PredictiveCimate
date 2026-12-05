@@ -111,11 +111,11 @@ PredictiveCimate/
 ├── app.py                 # Streamlit user interface and model workflow
 ├── data_loader.py         # Downloads and cleans OWID data
 ├── requirements.txt       # Python dependencies
-├── data/
-│   └── README.md          # Explains the generated local dataset
 ├── .gitignore
 └── README.md
 ```
+
+The `data/` folder and cleaned CSV are created automatically on first launch.
 
 ## Common issues
 

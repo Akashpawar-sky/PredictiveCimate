@@ -53,7 +53,7 @@ def load_climate_data() -> pd.DataFrame:
             "co2": "CO2",
             "gdp": "GDP",
             "population": "Population",
-            "primary_energy_consumption": "Energy",
+            "total_energy_supply": "Energy",
         }
     )
     cleaned["Year"] = pd.to_numeric(cleaned["Year"], errors="coerce")

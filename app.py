@@ -149,7 +149,7 @@ with tab_dashboard:
         fig, ax = plt.subplots(figsize=(6, 4))
         ax.scatter(country_data["Energy"], country_data["CO2"], alpha=0.7)
         ax.set_title("Energy consumption vs CO₂")
-        ax.set_xlabel("Primary energy consumption (TWh)")
+        ax.set_xlabel("Total energy supply (TWh)")
         ax.set_ylabel("CO₂ (million tonnes)")
         ax.grid(alpha=0.2)
         st.pyplot(fig, use_container_width=True)
@@ -216,7 +216,7 @@ with tab_data:
     st.markdown("### Cleaned annual dataset")
     st.write(
         "The downloaded OWID dataset is filtered to country-year records with "
-        "available CO₂, GDP, population and primary energy consumption."
+        "available CO₂, GDP, population and total energy supply."
     )
     st.dataframe(country_data, use_container_width=True, hide_index=True)
     st.download_button(
@@ -233,7 +233,7 @@ with tab_about:
 
         **College-level implementation**
         - Data source: Our World in Data CO₂ and Greenhouse Gas Emissions dataset.
-        - Input indicators: previous-year CO₂, GDP, population and primary energy consumption.
+        - Input indicators: previous-year CO₂, GDP, population and total energy supply.
         - Target: current-year CO₂ emissions.
         - Algorithms: Linear Regression and Random Forest Regression.
         - Evaluation: MAE, RMSE and R².

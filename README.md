@@ -90,10 +90,10 @@ Click the terminal and press **Ctrl + C**.
 
 ## Dataset and academic transparency
 
-- Source: [Our World in Data — CO₂ and Greenhouse Gas Emissions](https://github.com/owid/co2-data)
-- Raw CSV: https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv
-- The app uses annual country data from 1990 onward and keeps records where CO₂, GDP, population and primary energy consumption are all available.
-- Units follow the OWID dataset: CO₂ is in million tonnes; primary energy consumption is in TWh; GDP and population use the units supplied by OWID.
+- Source: [Our World in Data — CO₂ and Greenhouse Gas Emissions](https://catalog.ourworldindata.org/emissions/owid_co2/)
+- Raw CSV: https://catalog.ourworldindata.org/emissions/owid_co2/owid_co2.csv
+- The app uses annual country data from 1990 onward and keeps records where CO₂, GDP, population and total energy supply are all available.
+- Units follow the OWID dataset: CO₂ is in million tonnes; total energy supply is in TWh; GDP and population use the units supplied by OWID.
 - The cleaned file is generated locally at `data/climate_data.csv` on first launch. It is not committed as a fabricated or illustrative research dataset.
 
 **Important:** OWID data is updated periodically. Record the download date and dataset version used in your dissertation. Cite OWID as the data source.

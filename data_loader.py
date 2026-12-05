@@ -10,7 +10,7 @@ import pandas as pd
 PROJECT_DIR = Path(__file__).resolve().parent
 DATA_DIR = PROJECT_DIR / "data"
 DATA_FILE = DATA_DIR / "climate_data.csv"
-OWID_CSV_URL = "https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv"
+OWID_CSV_URL = "https://catalog.ourworldindata.org/emissions/owid_co2/owid_co2.csv"
 
 REQUIRED_COLUMNS = [
     "country",
@@ -18,7 +18,7 @@ REQUIRED_COLUMNS = [
     "co2",
     "gdp",
     "population",
-    "primary_energy_consumption",
+    "total_energy_supply",
 ]
 
 

@@ -31,7 +31,7 @@ with st.spinner("Loading verified climate data (first run may take a minute)..."
         st.exception(exc)
         st.stop()
 
-countries = sorted(climate["Country"].dropna().unique().tolist())
+countries = sorted(\n    name\n    for name, group in climate.groupby("Country")\n    if len(group.dropna(subset=["CO2", "GDP", "Population", "Energy"])) >= 13\n)
 default_country = countries.index("India") if "India" in countries else 0
 
 with st.sidebar:
